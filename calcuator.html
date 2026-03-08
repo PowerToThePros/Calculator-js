@@ -3,6 +3,8 @@
 <html>
   <head>
     <title>Calcuator</title>
+
+    <link rel="stylesheet" href="calculator.css">
   </head>
   <body>
     <h1>Calcuator</h1>
@@ -80,38 +82,13 @@
       updateDisplayText(calucation);
       calucation = '';
       localStorage.setItem('calc', calucation);
-    ">=</button>
+      ">=</button>
 
       <button onclick="
         updateCalculation(' / ');
       ">/</button>
     </div>
-   
 
-  
-
-
-    <script>
-
-      let displayText = document.querySelector('.js-displayText');
-
-      let calucation = '';
-      calucation = localStorage.getItem('calc') || calucation;
-
-      updateDisplayText(calucation);
-
-      function updateCalculation(operation)
-      {
-        calucation += operation;
-        updateDisplayText(calucation);
-
-        localStorage.setItem('calc', calucation);
-      }
-
-      function updateDisplayText(newText)
-      {
-        displayText.innerHTML = newText;
-      }
-    </script>
+    <script src="calculator.js"></script>
   </body>
 </html>
