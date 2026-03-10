@@ -37,7 +37,7 @@
         ">3</button>
 
         <button class ="circle-button orange-button" onclick="
-          updateCalculation(' + ');
+          updateCalculation('+');
         ">+</button>
       </div>
 
@@ -55,7 +55,7 @@
         ">6</button>
 
         <button class ="circle-button orange-button" onclick="
-          updateCalculation(' - ');
+          updateCalculation('-');
         ">-</button>
       </div>
 
@@ -73,7 +73,7 @@
         ">9</button>
 
         <button class ="circle-button orange-button" onclick="
-          updateCalculation(' * ');
+          updateCalculation('*');
         ">*</button>
       </div>
 
@@ -83,27 +83,34 @@
         ">0</button>
 
         <button class ="circle-button grey-button" onclick="
-          updateCalculation('.');
-        ">.</button>
+        updateCalculation('(');
+        ">(</button>
 
-        <button class ="circle-button orange-button" onclick="
-        updateDisplayHistory(calucation + ' =');
-        calucation = eval(calucation);
-        console.log(`calcuation: ${calucation}`)
-        updateDisplayText(calucation);
-        calucation = '';
-        localStorage.setItem('calc', calucation);
-        ">=</button>
+         <button class ="circle-button grey-button" onclick="
+        updateCalculation(')');
+        ">)</button>
 
         <button class="circle-button orange-button" onclick="
-          updateCalculation(' / ');
+          updateCalculation('/');
         ">/</button>
       </div>
 
       <div>
-        <button class ="clear-button" onclick="
+        <button class ="circle-button red-button" onclick="
         clearCalculation();
-        ">Clear</button>
+        ">clr</button>
+
+        <button class ="circle-button red-button" onclick="
+        deleteFromCalculation(1);
+        ">del</button>
+
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('.');
+        ">.</button>
+
+        <button class ="circle-button orange-button" onclick="
+        solveEquasion();
+        ">=</button>
       </div>
 
       </div>

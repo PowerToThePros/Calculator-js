@@ -31,15 +31,10 @@
   border: 1.5px solid rgb(29, 146, 255)
 }
 
-.clear-button{
-  border-radius: 25px;
-  width: 100px;
-  height: 50px;
-  margin: 2px;
+/*the clear button and the button to the right are not percisly aligend so that they have a .5 pixel difference which is weird*/
+.red-button{
   background-color: rgb(194, 65, 0);
   border: 1.5px solid rgb(194, 65, 0);
-  color: white;
-  font-size: 1.5em;
 }
 
 .display-text-holder{
