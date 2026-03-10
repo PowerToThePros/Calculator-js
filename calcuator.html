@@ -2,91 +2,113 @@
 
 <html>
   <head>
-    <title>Calcuator</title>
+    <title>Calculator</title>
 
     <link rel="stylesheet" href="calculator.css">
   </head>
   <body>
-    <h1>Calcuator</h1>
 
-    <div>
-      <p class ="js-displayText" style="height: 1em;"></p>
-    </div>
+    <h1>Calculator</h1>
 
-    <div>
-      <button onclick="
-         updateCalculation('1');
-      ">1</button>
+    <div class="calcuator-outline">
 
-      <button onclick="
-         updateCalculation('2');
-      ">2</button>
+      <div class="calculator-content">
 
-      <button onclick="
-        updateCalculation('3');
-      ">3</button>
+      <hr>
 
-      <button onclick="
-        updateCalculation(' + ');
-      ">+</button>
-    </div>
+      <div class="display-text-holder">
+      <p class ="js-result-calculation display-text result-calculation" style="height: 1em; margin-top: 40px;"></p>
+      <p class ="js-result-text display-text result-text" style="height: 1em;"></p>
+      </div>
 
-    <div>
-      <button onclick="
-         updateCalculation('4');
-      ">4</button>
+      <hr>
 
-      <button onclick="
-         updateCalculation('5');
-      ">5</button>
+      <div>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('1');
+        ">1</button>
 
-      <button onclick="
-         updateCalculation('6');
-      ">6</button>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('2');
+        ">2</button>
 
-      <button onclick="
-         updateCalculation(' - ');
-      ">-</button>
-    </div>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('3');
+        ">3</button>
 
-     <div>
-      <button onclick="
-        updateCalculation('7');
-      ">7</button>
+        <button class ="circle-button orange-button" onclick="
+          updateCalculation(' + ');
+        ">+</button>
+      </div>
 
-      <button onclick="
-         updateCalculation('8');
-      ">8</button>
+      <div>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('4');
+        ">4</button>
 
-      <button onclick="
-         updateCalculation('9');
-      ">9</button>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('5');
+        ">5</button>
 
-      <button onclick="
-         updateCalculation(' * ');
-      ">*</button>
-    </div>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('6');
+        ">6</button>
 
-    <div>
-      <button onclick="
-       updateCalculation('0');
-      ">0</button>
+        <button class ="circle-button orange-button" onclick="
+          updateCalculation(' - ');
+        ">-</button>
+      </div>
 
-      <button onclick="
-        updateCalculation('.');
-      ">.</button>
+      <div>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('7');
+        ">7</button>
 
-      <button onclick="
-      calucation = eval(calucation);
-      console.log(`calcuation: ${calucation}`)
-      updateDisplayText(calucation);
-      calucation = '';
-      localStorage.setItem('calc', calucation);
-      ">=</button>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('8');
+        ">8</button>
 
-      <button onclick="
-        updateCalculation(' / ');
-      ">/</button>
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('9');
+        ">9</button>
+
+        <button class ="circle-button orange-button" onclick="
+          updateCalculation(' * ');
+        ">*</button>
+      </div>
+
+      <div>
+        <button class ="circle-button grey-button" onclick="
+        updateCalculation('0');
+        ">0</button>
+
+        <button class ="circle-button grey-button" onclick="
+          updateCalculation('.');
+        ">.</button>
+
+        <button class ="circle-button orange-button" onclick="
+        updateDisplayHistory(calucation + ' =');
+        calucation = eval(calucation);
+        console.log(`calcuation: ${calucation}`)
+        updateDisplayText(calucation);
+        calucation = '';
+        localStorage.setItem('calc', calucation);
+        ">=</button>
+
+        <button class="circle-button orange-button" onclick="
+          updateCalculation(' / ');
+        ">/</button>
+      </div>
+
+      <div>
+        <button class ="clear-button" onclick="
+        clearCalculation();
+        ">Clear</button>
+      </div>
+
+      </div>
+    
+
     </div>
 
     <script src="calculator.js"></script>

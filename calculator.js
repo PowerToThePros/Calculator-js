@@ -1,4 +1,5 @@
-let displayText = document.querySelector('.js-displayText');
+let displayText = document.querySelector('.js-result-text');
+let displayHisory = document.querySelector('.js-result-calculation');
 
 let calucation = '';
 calucation = localStorage.getItem('calc') || calucation;
@@ -16,4 +17,17 @@ function updateCalculation(operation)
 function updateDisplayText(newText)
 {
   displayText.innerHTML = newText;
+}
+
+function updateDisplayHistory(newText)
+{
+  displayHisory.innerHTML = newText;
+}
+
+function clearCalculation()
+{
+  calucation = '';
+  displayText.innerHTML = calucation;
+  displayHisory.innerHTML = '';
+  localStorage.setItem('calc', calucation);
 }
